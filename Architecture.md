@@ -15,6 +15,7 @@
 [Paperclip]: https://github.com/thoughtbot/paperclip
 [Devise]: https://github.com/plataformatec/devise
 [omniauth-google-oauth2]: https://github.com/zquestz/omniauth-google-oauth2
+[Omniauth]: https://github.com/intridea/omniauth
 [Pundit]: https://github.com/elabs/pundit
 [Bootstrap]: https://getbootstrap.com
 [Heroku]: https://heroku.com
