@@ -1,5 +1,9 @@
 # Hosting: [Heroku](http://heroku.com)
 
+* View logs: `heroku logs -a mrhs-photo-blog [-t]
+
+* Run database migrations: `heroku ... db:migrate`
+
 # Authentication Providers
 
 * [Google](https://console.developers.google.com)
