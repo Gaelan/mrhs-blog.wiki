@@ -34,13 +34,13 @@ For associations where both sides are related to many of the other. For example,
   In `app/models/course.rb`:
   ```ruby
   has_many :course_units
-  has_many :units through: :course_units
+  has_many :units, through: :course_units
   ```
 
   In `app/models/unit.rb`:
   ```ruby
   has_many :course_units
-  has_many :courses through: :course_units
+  has_many :courses, through: :course_units
   ```
 
 * **Run the migrations**
