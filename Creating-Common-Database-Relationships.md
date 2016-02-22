@@ -4,7 +4,7 @@ For associations where both sides are related to many of the other. For example,
 
 * **Generate the scaffold or model** (scaffold objects near the top of the hierarchy, generate models for included objects):
 
-  Do this for each model that you are creating, some of the models may already exist if you are making changes to an existing application.
+  Do this for each model that you are creating, some of the models may already exist if you are making changes to an existing application. Skip this step if both models already exist.
 
   ```bash
   bin/rails g scaffold Unit title:string soi:text duration:integer
