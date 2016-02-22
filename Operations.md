@@ -1,6 +1,6 @@
 # Hosting: [Heroku](http://heroku.com)
 
-* View logs: `heroku logs -a mrhs-photo-blog [-t]
+* View logs: `heroic logs -a mrhs-photo-blog [-t]`
 
 * Run database migrations: `heroku ... db:migrate`
 
