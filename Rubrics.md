@@ -15,6 +15,7 @@ Each strand can have multiple rubrics that apply to it:
     autoscore:code   # An eval-able hunk of text that can returns true if this band appears to be met.
     
     belongs_to strand
+    belongs_to rubricable  # Polymorphic, can be a Strand for sure, maybe also a Course, Unit, or Project.
 ```
 
 ```
