@@ -1,0 +1,1 @@
+bin/rails g scaffold Score score:integer drop:boolean note:text
