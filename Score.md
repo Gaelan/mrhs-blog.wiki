@@ -1,1 +1,1 @@
-bin/rails g scaffold Score score:integer drop:boolean note:text
+bin/rails g scaffold Score score:integer drop:boolean note:text user:belongs_to assessment:belongs_to strand:belongs_to
