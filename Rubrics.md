@@ -8,6 +8,8 @@ Each strand can have multiple rubrics that apply to it:
 * A subject default rubric, this is a general description of how the objective is assessed in a particular subject. The "lowest" level of these three that is available is used as the default when creating a rubric for a strand of a specific task.
 * For consistency, if not as a practical thing, it would be possible to also have a rubric at an assessment level – this might be useful for an ELL class or if one section gets badly out of sync with the others.
 
+When creating a rubric in the context of a task, the rubricable field will be set if the level matches (you could create a higher level rubric in the context, in which case rubricable would not be set).
+
 ```
     level:integer    # The binding/source of the rubric (authority (IB, CCSS, etc.), school, subject, unit, task).
     band:text        # The performance band, either a number (1), a range (1..2), otherwise a label.
